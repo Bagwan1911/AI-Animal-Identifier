@@ -62,11 +62,6 @@ http://localhost:3000
 
 ---
 
-## 📸 Screenshot
-(Add your project screenshot here)
-
----
-
 ## 🔮 Future Improvements
 - Add offline model support
 - Improve accuracy
